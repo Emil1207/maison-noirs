@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="MAISON NOIR — contemporary fine dining, thoughtfully crafted." />
+    <title>MAISON NOIR — Contemporary Fine Dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="wordmark" href="#top" aria-label="Maison Noir home">MAISON <span>NOIR</span></a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span><span class="sr-only">Open menu</span></button>
+        <div class="nav-links" id="nav-links">
+          <a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+          <a class="button button--small" href="#reserve">Reserve a table</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media parallax" data-parallax=".12" role="img" aria-label="An intimate fine dining setting"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content shell">
+          <p class="eyebrow hero-eyebrow">Contemporary fine dining · Est. 2026</p>
+          <h1 id="hero-title">Where every detail<br /><em>becomes an experience.</em></h1>
+          <p class="hero-copy">Contemporary cuisine, thoughtfully crafted and beautifully presented in the heart of the city.</p>
+          <div class="hero-actions"><a class="button" href="#menu">Explore our menu</a><a class="text-link text-link--light" href="#reserve">Reserve a table <span>↗</span></a></div>
+        </div>
+        <a class="scroll-cue" href="#story"><span></span>Scroll to discover</a>
+      </section>
+
+      <section class="intro section shell" id="story">
+        <div class="intro-number reveal">01 <span>— Our philosophy</span></div>
+        <div class="intro-grid">
+          <div class="intro-copy reveal"><p class="eyebrow">A table with a point of view</p><h2>More than a meal.<br /><em>A moment made memorable.</em></h2><p>At MAISON NOIR, each course is a quiet conversation between season, place and imagination. We work with exceptional ingredients and a respect for the craft that brings them to life.</p><a class="text-link" href="#experience">Discover our story <span>↗</span></a></div>
+          <figure class="image-frame image-frame--chef reveal"><img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1100&q=85" alt="Chef adding a final touch to a plated dish" /><figcaption>Precision, with feeling.</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="dishes section" id="menu" aria-labelledby="dishes-title">
+        <div class="shell dishes-heading reveal"><p class="eyebrow">The seasonal selection</p><div><h2 id="dishes-title">Signature<br /><em>expressions.</em></h2><a class="text-link" href="#reserve">View complete menu <span>↗</span></a></div></div>
+        <div class="dish-grid shell">
+          <article class="dish-card reveal"><a href="#reserve" aria-label="Reserve to try Hokkaido scallop"><div class="dish-image"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Delicately plated seasonal dish" /></div><div class="dish-meta"><div><h3>Hokkaido Scallop</h3><p>Cauliflower · yuzu · caviar</p></div><span>18</span></div></a></article>
+          <article class="dish-card dish-card--offset reveal"><a href="#reserve" aria-label="Reserve to try Dry aged duck"><div class="dish-image"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85" alt="Artfully plated roast duck dish" /></div><div class="dish-meta"><div><h3>Dry-Aged Duck</h3><p>Cherry · endive · jus gras</p></div><span>34</span></div></a></article>
+          <article class="dish-card reveal"><a href="#reserve" aria-label="Reserve to try Dark chocolate"><div class="dish-image"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Rich chocolate dessert on a plate" /></div><div class="dish-meta"><div><h3>Dark Chocolate</h3><p>Malt · burnt caramel · cacao</p></div><span>14</span></div></a></article>
+        </div>
+        <p class="currency shell">All prices in USD · A discretionary 12.5% service charge is added.</p>
+      </section>
+
+      <section class="experience" id="experience" aria-labelledby="experience-title">
+        <div class="experience-media parallax" data-parallax=".08" role="img" aria-label="Warm, candlelit restaurant interior"></div>
+        <div class="experience-content shell reveal"><p class="eyebrow">The MAISON NOIR evening</p><h2 id="experience-title">An atmosphere<br />to <em>linger in.</em></h2><p>As daylight softens, the room gathers around firelight, rare bottles and the cadence of an evening unfolding at its own pace.</p><a class="button button--outline" href="#reserve">Plan your visit</a></div>
+      </section>
+
+      <section class="testimonials section shell" aria-label="Guest testimonials">
+        <div class="testimonial-label reveal"><p class="eyebrow">Notes from our guests</p><p class="quote-mark">“</p><div class="testimonial-controls"><button class="quote-button" type="button" data-quote="previous" aria-label="Previous testimonial">←</button><span id="quote-count">01 / 03</span><button class="quote-button" type="button" data-quote="next" aria-label="Next testimonial">→</button></div></div>
+        <figure class="quote reveal" aria-live="polite"><blockquote id="quote-text">“The kind of restaurant that makes you forget to check the time. Every course was precise, surprising and deeply satisfying.”</blockquote><figcaption id="quote-author">— Eliana R., New York</figcaption></figure>
+      </section>
+
+      <section class="reserve" id="reserve" aria-labelledby="reserve-title"><div class="reserve-media" role="img" aria-label="An intimate table set for dinner"></div><div class="reserve-shade"></div><div class="reserve-content shell reveal"><p class="eyebrow">Make an evening of it</p><h2 id="reserve-title">Your table<br /><em>awaits.</em></h2><p>Join us for an expression of contemporary dining, shaped around the season and your company.</p><a class="button" href="mailto:reservations@maisonnoir.example?subject=Reservation%20enquiry">Reserve your experience</a><p class="reservation-note">For reservations, email us or call +1 212 555 0196.</p></div></section>
+    </main>
+
+    <footer class="footer" id="contact"><div class="shell footer-grid"><div><a class="wordmark" href="#top">MAISON <span>NOIR</span></a><p class="footer-intro">Contemporary fine dining.<br />An experience beyond dining.</p></div><div><p class="footer-heading">Find us</p><address>18 Mercer Street<br />New York, NY 10013</address><a href="tel:+12125550196">+1 212 555 0196</a></div><div><p class="footer-heading">Opening hours</p><p>Tuesday — Thursday <span>18:00 — 23:00</span><br />Friday — Saturday <span>18:00 — 00:00</span><br />Sunday — Monday <span>Closed</span></p></div><div><p class="footer-heading">Follow</p><a href="#top">Instagram</a><a href="#top">Facebook</a><a href="#top">Newsletter</a></div></div><div class="shell footer-bottom"><span>© 2026 MAISON NOIR</span><span>Crafted with intention</span><a href="#top">Back to top ↑</a></div></footer>
+  </body>
+</html>
